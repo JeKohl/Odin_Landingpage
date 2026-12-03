@@ -1,0 +1,84 @@
+body {
+    height: 100vh;
+    font-family: Roboto;
+    display: flex;
+    flex-direction: column;
+}
+
+.darkbg {
+    background-color: #1F2937;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 16px;
+}
+
+.headerlogo {
+    font-size: 24px;
+    color: #F9FAF8;
+    font-weight: 600;
+}
+
+.headerlinks ul {
+    list-style-type: none;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.headerlinks li {
+    margin-left: 16px;
+}
+
+.headerlinks a {
+    text-decoration: none;
+    color: #F9FAF8;
+    font-size: 18px;
+}
+
+.herosection {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.herocard {
+    width: 400px;
+    text-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+}
+
+.heroheadline {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.herotext {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.herobutton {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-size: 20px;
+    font-weight: 200;
+    padding: 8px;
+    border-radius: 8px;
+    width: 100px;
+    margin-top: 16px;
+}
+
+.heroimg {
+    width: 400px;
+    height: 200px;
+    background-color: gray;
+    color: #F9FAF8;
+    text-align: center;
+    align-items: center;
+}
